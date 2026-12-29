@@ -722,6 +722,13 @@
       "description": "Red Matrix rain in the browser where every column is a poem, written as it falls by a very small language model."
     },
     {
+      "name": "blood-ai-bench",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/Mohammed-Darrige/blood-ai-bench",
+      "description": "Parity-verified Blood 0.0.26 vs. Rust and Python benchmark on hybrid search (BM25 + 384d cosine + RRF) and multilingual byte-level BPE, including incremental check timings and freestanding WASM size."
+    },
+    {
       "name": "bloodkey-rp2350",
       "category": "Programs",
       "subcategory": "Demos & Examples",
